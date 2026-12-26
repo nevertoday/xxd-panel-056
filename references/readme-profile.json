@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 056｜Negative-Space Memory Painting: keeps only the one core subject or relationship that makes a photo work and repaints it small against a vast near-white background, in loose, slightly naive opaque gouache, acrylic, oil pastel and dry oil — simple colour blocks, hand-drawn outlines, scraping, layering, showing-through and unfilled strokes, gently exaggerated proportions. A warm, lively artist's palette of cream yellow, apricot, peach, coral and old rose jumps against sky blue, pale teal, mint and grey-green, with a little brick red, deep green or black as anchors; colours may shift away from reality. A few free handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-056 or asks for naive gouache painting, minimal hand-painted memory or large-whitespace artist illustration from a photo.",
-  "short_description": "留白记忆画：只留一个核心意象，在巨大留白里用稚拙笔触和暖冷跳色重画照片",
+  "short_description": "杏黄灰蓝色块·不透明水粉·唱片内页卡：只留一个核心意象，在巨大留白里用稚拙笔触和暖冷跳色重画照片",
   "zh-CN": {
-    "name": "留白记忆画",
+    "name": "杏黄灰蓝色块·不透明水粉·唱片内页卡",
+    "old_name": "留白记忆画",
+    "open": "原图里的大桥、高架和暗底，画里一笔没留。米白底上浮着厚颜料和手写字。",
+    "points": [
+      {
+        "title": "不画大桥，颜色留在脚下",
+        "text": "大桥下走路那张，原照头顶压着橘红桥底，身后是灰蓝江水。画里桥没了，两种颜色挪到脚下，成了橘红和灰蓝的厚色块。头上一下子敞亮了，迈步的男生像踩着那片江边的颜色在走。",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "把黑影画成脚下的光带",
+        "text": "几笔带毛边的暖黄厚涂，从车轮下斜扫出去，这是红帽骑车那张。原本的黑影换成亮黄，左边手写的英文说，有些光，只在你往前走时才出现。字和黄带一呼应，脚下不像影子，倒像骑出来的光。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "新手写水粉常写「低饱和灰调」，又按原图涂匀，容易灰成一片。改法是允许局部换色，用杏黄配灰蓝撞色，再补上干刷露底。",
+    "trick_prompt": "极浅米白底大留白，留主体和一两笔色块；不透明水粉厚涂，带干刷毛边露底；杏黄配灰蓝局部换色，加细手写字。",
+    "when": "背景暗或杂的照片：桥下走路、逆光骑车、暗处的两只酒杯或一束花。",
     "tagline": "只留下照片里一个核心意象，在巨大留白里用稚拙笔触和暖冷跳色重新画出来。",
     "look": "照片只剩一个核心主体，或两个对象之间那段真正动人的距离，其余环境都删掉，放在接近白色、贴合照片冷暖的大片背景里，常常偏置、裁切或落在低处。画法松弛稚拙：不透明水粉、丙烯、粉蜡和干性油画，概括色块、手绘轮廓、刮擦、覆盖和没填满的笔触，比例略带笨拙夸张，但身份和姿态是准的。颜色是温暖明快的艺术家色盘：奶油黄、杏色、粉橘、珊瑚粉、旧玫瑰，和天空蓝、浅青绿、薄荷绿碰撞，偶尔一点砖红、深绿或黑色压住画面，颜色可以跳色、错色。文字只有极少几个手写词句。",
     "traits": ["核心意象", "近白背景", "暖冷跳色", "停顿笔触", "视觉隐喻"],
