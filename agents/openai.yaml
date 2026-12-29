@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-056"
   short_description: "杏黄灰蓝色块·不透明水粉·唱片内页卡：只留一个核心意象，在巨大留白里用稚拙笔触和暖冷跳色重画照片"
-  default_prompt: "Use $xxd-panel-056 to turn my photo into Negative-Space Memory Painting artwork."
+  default_prompt: "Use $xxd-panel-056 to turn my photo into Apricot & Grey-Blue Blocks artwork."
 
 policy:
   allow_implicit_invocation: true

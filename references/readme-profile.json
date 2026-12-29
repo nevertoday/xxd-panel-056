@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 056｜Negative-Space Memory Painting: keeps only the one core subject or relationship that makes a photo work and repaints it small against a vast near-white background, in loose, slightly naive opaque gouache, acrylic, oil pastel and dry oil — simple colour blocks, hand-drawn outlines, scraping, layering, showing-through and unfilled strokes, gently exaggerated proportions. A warm, lively artist's palette of cream yellow, apricot, peach, coral and old rose jumps against sky blue, pale teal, mint and grey-green, with a little brick red, deep green or black as anchors; colours may shift away from reality. A few free handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-056 or asks for naive gouache painting, minimal hand-painted memory or large-whitespace artist illustration from a photo.",
+  "skill_description": "XXD Panel 056｜Apricot & Grey-Blue Blocks · Opaque Gouache · Record Insert: keeps only the one core subject or relationship that makes a photo work and repaints it small against a vast near-white background, in loose, slightly naive opaque gouache, acrylic, oil pastel and dry oil — simple colour blocks, hand-drawn outlines, scraping, layering, showing-through and unfilled strokes, gently exaggerated proportions. A warm, lively artist's palette of cream yellow, apricot, peach, coral and old rose jumps against sky blue, pale teal, mint and grey-green, with a little brick red, deep green or black as anchors; colours may shift away from reality. A few free handwritten words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-056 or asks for naive gouache painting, minimal hand-painted memory or large-whitespace artist illustration from a photo.",
   "short_description": "杏黄灰蓝色块·不透明水粉·唱片内页卡：只留一个核心意象，在巨大留白里用稚拙笔触和暖冷跳色重画照片",
   "zh-CN": {
     "name": "杏黄灰蓝色块·不透明水粉·唱片内页卡",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Negative-Space Memory Painting",
+    "name": "Apricot & Grey-Blue Blocks · Opaque Gouache · Record Insert",
+    "old_name": "Negative-Space Memory Painting",
+    "open": "Not a single stroke of the bridge, overpass, or dark background makes it into the paintings. Thick paint and handwritten words simply float on a pale off-white ground.",
+    "points": [
+      {
+        "title": "Drop the bridge, keep the colours underfoot",
+        "text": "In the one with someone walking under the bridge, the photo has the bridge's orange-red underside pressing overhead and grey-blue river water behind. The painting drops the bridge and moves both colours underfoot as thick blocks of orange-red and grey-blue. Suddenly the space above feels wide open, and the person mid-stride looks like they're walking across those riverside colours.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "Paint the dark shadow as a band of light",
+        "text": "In the one with the cyclist in a red hat, a few thick strokes of warm yellow with rough edges sweep diagonally out from under the wheels. The original dark shadow turns bright yellow, and handwritten words on the left read “some lights only appear when you move forward.” As the words echo that yellow band, the patch underfoot stops looking like a shadow and feels like light made by riding.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "Beginners prompting for opaque gouache often write “muted grey tones” and ask for even fills matching the photo, so the whole image turns into flat grey mud. Allow selective colour swaps instead: play apricot off grey-blue for contrast, and add dry-brush strokes with exposed ground showing through.",
+    "trick_prompt": "Extremely pale off-white background with large areas of negative space, keeping only the main subject and one or two brushed colour blocks. Thick opaque gouache with rough dry-brush edges and exposed ground. Selective colour swaps pairing apricot with grey-blue, plus fine handwritten text.",
+    "when": "Photos with dark or cluttered backgrounds: walking under a bridge, a backlit cyclist, or a dark shot of two wine glasses or a bunch of flowers.",
     "tagline": "Keeps one core image from your photo and repaints it in vast whitespace with naive brushwork and warm–cool colour jumps.",
     "look": "Only one core subject remains, or the moving distance between two things, with the rest of the setting removed; it sits on a large near-white ground tuned to the photo's warmth or coolness, often off-centre, cropped or low in the frame. The painting is loose and slightly naive: opaque gouache, acrylic, oil pastel and dry oil, with simple colour blocks, hand-drawn outlines, scraping, layering and unfilled strokes, proportions a little clumsy and exaggerated but identity and pose correct. The palette is warm and lively: cream yellow, apricot, peach, coral and old rose against sky blue, pale teal and mint, with an occasional brick red, deep green or black as an anchor, and colours free to jump away from reality. Text is just a few handwritten words.",
     "traits": ["Core image", "Near-white ground", "Warm–cool colour jumps", "Paused brushwork", "Visual metaphor"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "余白の記憶画",
-    "tagline": "写真から核となるイメージを一つだけ残し、巨大な余白の中に素朴な筆致と暖色寒色の跳ねる色で描き直します。",
+    "name": "アプリコットとブルーグレー・ガッシュ・レコード封入カード",
+    "old_name": "余白の記憶画",
+    "open": "元の写真にあった橋や高架、暗い背景は、絵では一筆も残していません。ごく淡いオフホワイトの背景に、厚く塗った絵の具と手書きの文字だけが浮かんでいます。",
+    "points": [
+      {
+        "title": "橋は描かず、色だけ足元に",
+        "text": "橋の下を歩く1枚です。元の写真では頭上をオレンジレッドの橋の裏側が覆い、後ろにはブルーグレーの川が広がっています。絵では橋をすっかり消し、その2つの色を足元へ移して、厚塗りの色面に置き換えました。頭上がぱっと開けて、歩いている人が川辺の色を踏んで進んでいるように見えます。",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "黒い影を足元の光の帯に",
+        "text": "赤い帽子で自転車に乗る1枚です。車輪の下から、端のかすれた温かな黄色を数筆、厚く斜めに払っています。元の黒い影を明るい黄色に替え、左には手書きの英語「some lights only appear when you move forward.」（前に進むときだけ現れる光がある）を添えています。言葉と黄色の帯が響き合って、足元が影ではなく、こいで生み出した光のように見えてきます。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "ガッシュのプロンプトでは、初心者は「低彩度のグレー調」と書いて元画像どおりに均一に塗らせてしまい、一面が灰色っぽくなりがちです。コツは、部分的に色を置き換えることを許し、アプリコットとブルーグレーを対比させて、ドライブラシで下地を見せることです。",
+    "trick_prompt": "ごく淡いオフホワイトの背景に大きな余白を取り、被写体と1〜2筆の色面だけを残す。ガッシュの厚塗りで、ドライブラシのかすれた端から下地を見せる。アプリコットとブルーグレーで部分的に色を置き換え、細い手書き文字を添える。",
+    "when": "背景が暗かったり、ごちゃついていたりする写真：橋の下を歩く場面、逆光の自転車、暗い場所にある2つのグラスや1束の花。",
+    "tagline": "写真から核となるモチーフを1つだけ残し、大きな余白の中で、素朴なタッチに暖色・寒色の対比を効かせて描き直します。",
     "look": "残るのは核となる主役一つ、あるいは二つのもののあいだにある心を動かす距離だけで、ほかの環境は削ります。写真の寒暖に合わせたほぼ白の広い地に置かれ、中心を外したり、切り取ったり、低い位置に置いたりします。描き方はゆるく素朴で、不透明なガッシュ、アクリル、オイルパステル、乾いた油彩による大まかな色面、手描きの輪郭、ひっかき、塗り重ね、塗り残し。比率は少し不器用に誇張されますが、何であるかと姿勢は正確です。色は暖かく明るい画家のパレットで、クリームイエロー、杏色、ピーチ、珊瑚色、オールドローズが、空色、淡い青緑、ミントとぶつかり、ときどきレンガ色、深緑、黒が画面を締めます。色は現実から外れて跳ねても構いません。文字はごく少ない手書きの言葉だけです。",
-    "traits": ["核のイメージ", "ほぼ白の地", "暖寒の跳ねる色", "止まる筆致", "視覚の比喩"],
+    "traits": ["核となるモチーフ", "ごく淡いオフホワイトの背景", "暖色・寒色の対比", "間のある筆運び", "視覚的なメタファー"],
     "good": [
       "シンプルで気持ちのこもった写真：人の後ろ姿、猫、テーブルの上のりんご一つ",
       "二つのもののあいだに距離や関係がある画面：海辺の二人、窓の外の一本の木、人と犬",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "여백의 기억 그림",
-    "tagline": "사진에서 핵심 이미지 하나만 남기고, 거대한 여백 속에 서툰 붓결과 따뜻하고 차가운 색의 도약으로 다시 그립니다.",
+    "name": "살구 노랑과 회청 색면 · 불투명 과슈 · 음반 속지",
+    "old_name": "여백의 기억 그림",
+    "open": "원래 사진 속 큰 다리, 고가도로, 어두운 배경은 그림에 한 획도 남지 않았어요. 연한 아이보리 배경 위에 두툼한 물감과 손글씨가 떠 있어요.",
+    "points": [
+      {
+        "title": "다리는 빼고, 색만 발밑에",
+        "text": "다리 아래를 걷는 그림이에요. 원래 사진에서는 주홍빛 다리 밑면이 머리 위를 누르고, 뒤로는 회청색 강물이 펼쳐져 있어요. 그림에서는 다리를 없애고 두 색을 발밑으로 내려 주홍빛과 회청색의 두툼한 색면으로 깔았어요. 머리 위가 확 트이면서, 걷는 사람이 그 강가 색을 밟고 걸어가는 것처럼 보여요.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "검은 그림자를 발밑의 빛줄기로",
+        "text": "빨간 모자를 쓰고 자전거 타는 그림이에요. 두툼하고 따뜻한 노란색 붓질이 가장자리를 거칠게 남기며 바퀴 밑에서 비스듬히 뻗어 나가요. 원래 검은 그림자였던 자리를 밝은 노란색으로 바꿨고, 왼쪽에 손글씨로 적힌 영어 문장 'Some lights only appear when you move forward.'는 어떤 빛은 앞으로 나아갈 때만 나타난다는 뜻이에요. 글과 노란 띠가 서로 호응하면서 발밑이 그림자가 아니라, 달리면서 만들어 낸 빛처럼 보여요.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "초보자가 불투명 과슈 프롬프트를 쓸 때 흔히 '채도가 낮은 회색 톤'이라고 적고 원래 사진대로 고르게 칠하면, 전체가 밋밋한 회색빛으로 뭉개지기 쉬워요. 대신 부분 색 교체를 허용해 살구 노랑과 회청색을 대비시키고, 드라이 브러시로 바탕이 비치게 남겨 보세요.",
+    "trick_prompt": "아주 옅은 아이보리 배경에 넓은 여백, 주 피사체와 1~2번 붓질한 색면만 남김; 불투명 과슈로 두툼하게 채색, 거친 가장자리의 드라이 브러시로 바탕 노출; 살구 노랑과 회청색으로 부분 색 교체, 가는 손글씨 추가.",
+    "when": "배경이 어둡거나 복잡한 사진: 다리 아래를 걷는 모습, 역광 속에서 자전거 타는 모습, 어두운 곳의 술잔 두 개나 꽃 한 다발.",
+    "tagline": "사진 속 핵심 모티프 하나만 남기고, 아주 넓은 여백 위에 따뜻한 색과 차가운 색의 뚜렷한 대비와 서툰 붓질로 다시 그립니다.",
     "look": "남는 것은 핵심 주인공 하나, 혹은 두 대상 사이의 마음을 움직이는 거리뿐이고 나머지 환경은 지웁니다. 사진의 따뜻함과 차가움에 맞춘 거의 흰색의 넓은 바탕 위에 놓이며, 한쪽으로 치우치거나 잘리거나 낮은 곳에 자리합니다. 그림은 느슨하고 천진하게, 불투명 과슈, 아크릴, 오일 파스텔, 마른 유화로 큼직한 색면, 손으로 그린 윤곽, 긁기, 덧칠, 칠하지 않은 자리를 남깁니다. 비율은 조금 서툴게 과장되지만 정체와 자세는 정확합니다. 색은 따뜻하고 경쾌한 화가의 팔레트로, 크림 옐로, 살구색, 피치, 산호색, 올드 로즈가 하늘색, 연한 청록, 민트와 부딪치고, 가끔 벽돌색, 짙은 초록, 검정이 화면을 잡아 줍니다. 색은 현실에서 벗어나 튀어도 됩니다. 글자는 손글씨 단어 몇 개뿐입니다.",
-    "traits": ["핵심 이미지", "거의 흰 바탕", "온냉 색의 도약", "멈춘 붓결", "시각적 은유"],
+    "traits": ["핵심 모티프", "흰색에 가까운 배경", "따뜻한 색과 차가운 색의 선명한 대비", "멈춤이 있는 붓질", "시각적 은유"],
     "good": [
       "단순하고 감정이 담긴 사진: 누군가의 뒷모습, 고양이, 식탁 위 사과 하나",
       "두 대상 사이에 거리나 관계가 있는 장면: 바닷가의 두 사람, 창밖의 나무 한 그루, 사람과 강아지",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "لوحة الذاكرة بالفراغ",
-    "tagline": "يُبقي صورة جوهرية واحدة من صورتك ويعيد رسمها في فراغ شاسع بضربات عفوية وقفزات لونية بين الدافئ والبارد.",
+    "name": "كتل مشمشية وزرقاء رمادية · غواش معتم · بطاقة ألبوم داخلية",
+    "old_name": "لوحة الذاكرة بالفراغ",
+    "open": "لم تترك اللوحة أثراً للجسر الكبير أو الطريق العلوي أو الخلفية الداكنة. على خلفية بيضاء مائلة للكريمي، تطفو طبقات لون سميكة وكلمات بخط اليد.",
+    "points": [
+      {
+        "title": "بلا جسر، والألوان تحت القدمين",
+        "text": "في صورة المشي تحت الجسر، يجثم الجزء السفلي من الجسر بلونه البرتقالي المحمر فوق الرأس في اللقطة الأصلية، وتمتد مياه النهر الزرقاء الرمادية في الخلفية. في اللوحة اختفى الجسر، ونُقل اللونان تحت القدمين على هيئة كتل لونية سميكة بالبرتقالي المحمر والأزرق الرمادي. فانفتح أعلى اللوحة فجأة وأصبح مشرقاً، وبدا الشخص كأنه يخطو فوق ألوان ضفة النهر.",
+        "sample": "sample-04.jpg"
+      },
+      {
+        "title": "الظل الأسود صار شريط ضوء",
+        "text": "بضع ضربات سميكة صفراء دافئة ذات حواف خشنة تمتد مائلة من تحت العجلتين؛ هذه صورة الشخص ذي القبعة الحمراء على الدراجة. حلّ أصفر ساطع محلّ الظل الأسود الأصلي، وتقول العبارة الإنجليزية المكتوبة بخط اليد على اليسار «some lights only appear when you move forward.» أي إن بعض الضوء لا يظهر إلا حين تمضي إلى الأمام. ومع هذا التجاوب بين الكلمات والشريط الأصفر، لا يبدو ما تحت العجلتين ظلاً، بل ضوءاً تصنعه قيادة الدراجة.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "عند كتابة موجّه للغواش المعتم، يكتب المبتدئون غالباً «درجات رمادية منخفضة التشبع» ويلوّنون بالتساوي كما في الصورة الأصلية، فتبدو اللوحة كلها رمادية باهتة. البديل هو السماح بتبديل موضعي للألوان، وإحداث تباين لوني بين المشمشي والأزرق الرمادي، مع ضربات بفرشاة شبه جافة تكشف الأرضية.",
+    "trick_prompt": "خلفية بيضاء مائلة للكريمي الفاتح جداً مع مساحة فارغة واسعة، يُحتفظ فقط بالموضوع الرئيسي وبضربة أو ضربتين من الكتل اللونية؛ تلوين سميك بغواش معتم بفرشاة شبه جافة تترك ضربات ذات حواف خشنة تكشف الأرضية؛ تبديل موضعي لبعض الألوان إلى المشمشي والأزرق الرمادي، مع كتابة يدوية بخط رفيع.",
+    "when": "الصور ذات الخلفية الداكنة أو المزدحمة: المشي تحت جسر، وركوب الدراجة عكس الضوء، وكأسا نبيذ أو باقة زهور في مكان مظلم.",
+    "tagline": "يحتفظ بعنصر محوري واحد فقط من الصورة، ويعيد رسمه في مساحة فارغة واسعة بضربات فرشاة ذات بساطة طفولية وتباين لوني بين الدافئ والبارد.",
     "look": "لا يبقى إلا موضوع جوهري واحد، أو المسافة المؤثرة بين شيئين، ويُحذف باقي المحيط؛ ويوضع على أرضية واسعة قريبة من الأبيض توافق دفء الصورة أو برودتها، كثيراً ما يكون بعيداً عن المركز أو مقصوصاً أو منخفضاً في الإطار. الرسم مرتخٍ وفيه شيء من السذاجة: غواش معتم وأكريليك وباستيل زيتي وزيت جاف، بكتل لونية مبسطة وحدود مرسومة باليد وكشط وتراكب وضربات لم تملأ مكانها، ونِسب فيها مبالغة خرقاء قليلاً مع بقاء الهوية والوضعية صحيحتين. الألوان لوحة فنان دافئة حيوية: أصفر كريمي ومشمشي وخوخي ومرجاني ووردي عتيق في مواجهة أزرق سماوي وأخضر مزرق فاتح ونعناعي، مع أحمر طوبي أو أخضر داكن أو أسود أحياناً لتثبيت التكوين، ويمكن للألوان أن تقفز بعيداً عن الواقع. النص بضع كلمات بخط اليد فقط.",
-    "traits": ["صورة جوهرية", "أرضية شبه بيضاء", "قفزات لونية دافئة وباردة", "ضربات متوقفة", "استعارة بصرية"],
+    "traits": ["عنصر بصري محوري", "خلفية شبه بيضاء", "تباين لوني بين الدافئ والبارد", "ضربات فرشاة ذات وقفات", "استعارة بصرية"],
     "good": [
       "صور بسيطة فيها شعور: شخص من الخلف، قطة، تفاحة على طاولة",
       "صور فيها مسافة أو علاقة بين شيئين: شخصان على البحر، شجرة خارج نافذة، شخص وكلب",

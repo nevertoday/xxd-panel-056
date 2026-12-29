@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 056｜Negative-Space Memory Painting
+# XXD Panel 056｜Apricot & Grey-Blue Blocks · Opaque Gouache · Record Insert
 
 **Keeps one core image from your photo and repaints it in vast whitespace with naive brushwork and warm–cool colour jumps.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Not a single stroke of the bridge, overpass, or dark background makes it into the paintings. Thick paint and handwritten words simply float on a pale off-white ground.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091730850723586307"><img src="./assets/examples/sample-04.jpg" alt="Drop the bridge, keep the colours underfoot"></a><br><strong>Drop the bridge, keep the colours underfoot</strong><br>In the one with someone walking under the bridge, the photo has the bridge's orange-red underside pressing overhead and grey-blue river water behind. The painting drops the bridge and moves both colours underfoot as thick blocks of orange-red and grey-blue. Suddenly the space above feels wide open, and the person mid-stride looks like they're walking across those riverside colours.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2091730850723586307"><img src="./assets/examples/sample-03.jpg" alt="Paint the dark shadow as a band of light"></a><br><strong>Paint the dark shadow as a band of light</strong><br>In the one with the cyclist in a red hat, a few thick strokes of warm yellow with rough edges sweep diagonally out from under the wheels. The original dark shadow turns bright yellow, and handwritten words on the left read “some lights only appear when you move forward.” As the words echo that yellow band, the patch underfoot stops looking like a shadow and feels like light made by riding.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Beginners prompting for opaque gouache often write “muted grey tones” and ask for even fills matching the photo, so the whole image turns into flat grey mud. Allow selective colour swaps instead: play apricot off grey-blue for contrast, and add dry-brush strokes with exposed ground showing through.
+
+Copy this line:
+
+> Extremely pale off-white background with large areas of negative space, keeping only the main subject and one or two brushed colour blocks. Thick opaque gouache with rough dry-brush edges and exposed ground. Selective colour swaps pairing apricot with grey-blue, plus fine handwritten text.
+
+**When to use it:** Photos with dark or cluttered backgrounds: walking under a bridge, a backlit cyclist, or a dark shot of two wine glasses or a bunch of flowers.
+
+**Formerly:** Negative-Space Memory Painting<br>**Keywords:** Core image · Near-white ground · Warm–cool colour jumps · Paused brushwork · Visual metaphor
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 056 prompt.
 
-- **What it looks like:** Only one core subject remains, or the moving distance between two things, with the rest of the setting removed; it sits on a large near-white ground tuned to the photo's warmth or coolness, often off-centre, cropped or low in the frame. The painting is loose and slightly naive: opaque gouache, acrylic, oil pastel and dry oil, with simple colour blocks, hand-drawn outlines, scraping, layering and unfilled strokes, proportions a little clumsy and exaggerated but identity and pose correct. The palette is warm and lively: cream yellow, apricot, peach, coral and old rose against sky blue, pale teal and mint, with an occasional brick red, deep green or black as an anchor, and colours free to jump away from reality. Text is just a few handwritten words.
-- **Keywords:** Core image · Near-white ground · Warm–cool colour jumps · Paused brushwork · Visual metaphor
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
